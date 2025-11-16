@@ -1,0 +1,12 @@
+zemi p10-4
+・引数を与え、返り値も使う
+forward(),back(),right(),left(),
+
+・引数も与えず、返り値も使わない
+up(),down()
+
+・引数は与えるが返り値は使わない
+forward(),back(),right(),left(),goto(),setpos(),setheading()
+
+・引数は与えないが返り値を使う
+pos(),heading(),isdown()
